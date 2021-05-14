@@ -51,9 +51,9 @@ Components for Receiver Section
 * Robot Chassis
 
 ### Where do I see the use of gesture controlled  robots in day to day life?
-• Wireless controlled robots are very useful in many applications like remote surveillance, military etc.
-• Hand gesture controlled robot can be used by physically challenged in wheelchairs.
-• Hand gesture controlled industrial grade robotic arms can be developed. 
-• Entertainment applications – Most videogames today are played either on game consoles, arcade units or PCs, and all require a combination of input devices. Gesture recognition can be used to truly immerse a players in the game world like never before. 
-• Automation systems – In homes, offices, transport vehicles and more, gesture recognition can be incorporated to greatly increase usability and reduce the resources necessary to create primary or secondary input systems like remote controls, car entertainment systems with buttons or similar. 
-• An easier life for the disabled – One of the biggest challenges faced today is providing separate and equally non cumbersome services to the differently abled and handicapped. While there are special provisions around the world, there’s still huge room for improvement to bring all lives on equal footing. Gesture recognition technology can eliminate a lot of manual labor and make life much easier for those who aren’t as fortunate as most of us are.
+*  Wireless controlled robots are very useful in many applications like remote surveillance, military etc.
+*  Hand gesture controlled robot can be used by physically challenged in wheelchairs.
+*  Hand gesture controlled industrial grade robotic arms can be developed. 
+*  Entertainment applications – Most videogames today are played either on game consoles, arcade units or PCs, and all require a combination of input devices. Gesture recognition can be used to truly immerse a players in the game world like never before. 
+*  Automation systems – In homes, offices, transport vehicles and more, gesture recognition can be incorporated to greatly increase usability and reduce the resources necessary to create primary or secondary input systems like remote controls, car entertainment systems with buttons or similar. 
+*  An easier life for the disabled – One of the biggest challenges faced today is providing separate and equally non cumbersome services to the differently abled and handicapped. While there are special provisions around the world, there’s still huge room for improvement to bring all lives on equal footing. Gesture recognition technology can eliminate a lot of manual labor and make life much easier for those who aren’t as fortunate as most of us are.
