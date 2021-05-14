@@ -1,4 +1,4 @@
-### _Welcome to the Repo-02 wiki!_
+# ### _Welcome to the Repo-02 wiki!_
 
 ## _Gesture Controlled Robot_
 
