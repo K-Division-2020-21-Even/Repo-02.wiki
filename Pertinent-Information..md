@@ -1,6 +1,6 @@
 
 
-## ## _Gesture Controlled Robot_
+## _Gesture Controlled Robot_
 
 Aim: The aim of the project is to develop a human machine interface. The objective of this project is to build a car that
 can be controlled by gestures. In this project user is able to control motions of the car by wearing controller glove
@@ -8,7 +8,7 @@ and performing suitable gestures.
 
 ## Introduction -
 
-###  ### What is a Gesture Controlled Robot?
+###  What is a Gesture Controlled Robot?
 
 In this short journey let us introduce you to a Gesture controlled robot.
 A Robot is an electro-mechanical system that is operated by a computer program. Robots can be autonomous or semi-autonomous. An autonomous robot is not controlled by human and acts on its own decision by sensing its environment.
@@ -19,7 +19,7 @@ So here, we are going to talk about a hand gesture controlled robot. Some of the
 
 So what we are going to do here is instead of using a traditional remote with buttons we here use the gestures of a human hand to control the motion  of the robot. 
 
-### ## Need Statement
+### Need Statement
 
 An important aspect of a successful robotic system is the Human-Machine interaction. In the early years the only way to communicate with a robot was to program which required extensive hard work. With the development in science and robotics, gesture based recognition came into life. Gestures originate from any bodily motion or state but commonly originate from the face or hand. Gesture recognition can be considered as a way for computer to understand human body language. This has minimized the need for text interfaces and GUIs (Graphical User Interface).In spite of the fact that there are numerous controlled robots using commands from user or self-controlled that uses GPS and sensors, the requirement for gesture controlled robots are on ascent for military purposes, which is called as Unmanned ground vehicles (UGVs). Adding to that, the traditional wired buttons controlled robot becomes very bulgy. The Wireless Hand
 controlled Robot will function by a wearable hand glove from which the movements of the hand can be used as the input for the
@@ -34,7 +34,7 @@ motion of the robot.
 *  Automation systems – In homes, offices, transport vehicles and more, gesture recognition can be incorporated to greatly increase usability and reduce the resources necessary to create primary or secondary input systems like remote controls, car entertainment systems with buttons or similar. 
 *  An easier life for the disabled – One of the biggest challenges faced today is providing separate and equally non cumbersome services to the differently abled and handicapped. While there are special provisions around the world, there’s still huge room for improvement to bring all lives on equal footing. Gesture recognition technology can eliminate a lot of manual labor and make life much easier for those who aren’t as fortunate as most of us are.
 
-Reference :-
+### Reference :-
 1) Internet.
    
    a)https://www.electronicshub.org/hand-gesture-controlled-robot/
