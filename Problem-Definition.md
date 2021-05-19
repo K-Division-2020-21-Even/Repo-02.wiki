@@ -20,3 +20,8 @@ We need a gesture controlled robot to deliver small packages which may include f
 |12|How does the bot work?|Wireless communication|Functions|
 |13|How is the bot controlled?|Through hand gestures|Functions|
 |14|Extra advantages of the bot?|Used to monitor the patients in the wards|Functions|
+
+Problem Definition-
+
+Version 1.1
+Design a wireless gesture controlled robot which can be controlled over hand gestures and deliver certain goods within the range of its communication.
