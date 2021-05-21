@@ -12,7 +12,7 @@ We need a gesture controlled robot to deliver small packages which may include f
 |4| Should the glove be skin friendly?|Yes|Objective|
 |5|What should be its range?|10 Metres|Constraints|
 |6|What should be the maximum weight?|5-6kilograms|Constraints|
-|7|What should be the size of the bot?|Dimensions: 30cm *30cm*30cm|Constraints|
+|7|What should be the size of the bot?|Dimensions: 30cmx30cmx30cm|Constraints|
 |8|What should be the battery backup?|2 Hours|Constraints|
 |9|What should be the speed of bot?|2km|Constraints|
 |10|How much a machine can cost?|Budget should not exceed Rs.6000|Constraints|
