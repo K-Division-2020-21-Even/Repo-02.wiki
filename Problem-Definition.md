@@ -24,7 +24,7 @@ We need a gesture controlled robot to deliver small packages which may include f
 Problem Definition-
 
 Version 1.1
-Design a wireless gesture controlled robot which can be controlled over hand gestures and deliver certain goods within the range of its communication.
+**Design a wireless gesture controlled robot which can be controlled over hand gestures and deliver certain goods within the range of its communication.
 
 ### 1.2 Identifying client's Objective:
 |SL.NO|Objective|
@@ -35,7 +35,7 @@ Design a wireless gesture controlled robot which can be controlled over hand ges
 |4|Bot is skin friendly.|
 
 ### Problem definition 1.2
-Design a gesture controlled bot that will help in supplying medications to the patients while maintaining social distancing, which is user and skin friendly.
+**Design a gesture controlled bot that will help in supplying medications to the patients while maintaining social distancing, which is user and skin friendly.
 
 ### 1.3 Identifying client's Constraints
 |SL.NO|Constraints|
@@ -48,7 +48,7 @@ Design a gesture controlled bot that will help in supplying medications to the p
 |6|Maximum cost of the Bot should not exceed Rs.6000|
 
 ### Problem definition 1.3
-Design a gesture controlled bot whose range must cover 10 meters.The total wieght of the bot must be 5-6 Kilograms.The total size of the bot be underthe dimension of 30cm*30cm*30cm.The battery backupshould be of 2 hours.The speed of the bot must be such that ,it reach the destion at 2Km/hour.The total cost of the bot should not exceed Rs.6000.
+**Design a gesture controlled bot whose range must cover 10 meters. The total weight of the bot must be 5-6 Kilograms with dimension of bot as 30cm*30cm*30cm.The battery backup should be of 2 hours and the speed of the bot must be such that ,it reach the destination at 2Km/hour and the total cost of the bot should not exceed Rs.6000.
 
 ### 1.4 Identifying client's functions
 |SL.NO|Functions|
@@ -57,4 +57,7 @@ Design a gesture controlled bot whose range must cover 10 meters.The total wiegh
 |2|Bot works on wireless communication.|
 |3|Bot is controlled through hand gestures.|
 |4|The extra advantage of the bot is to monitor the patients in the wards.|
+
+### Problem definition 1.4
+**Design a gesture controlled bot that will help in supplying medications to the patients while maintaining social distancing, which is user and skin friendly. The bot should have range must cover 10 meters with  total weight of 5-6 Kilograms. The dimension of bot should be 30cm*30cm*30cm with battery backup of 2 hours and the speed of the bot must be such that ,it reach the destination at 2Km/hour. The total cost of the bot should not exceed Rs.6000.The functions of the bot should include detection of obstacle in the path which works on wireless communications and controlled through hand gestures and the extra advantage of the bot is to monitor the patients in the wards.
 
