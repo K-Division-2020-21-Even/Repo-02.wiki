@@ -34,7 +34,8 @@ Design a wireless gesture controlled robot which can be controlled over hand ges
 |3|Bot is user friendly.|
 |4|Bot is skin friendly.|
 
-### Problem definition 1.2
+### Problem definition 
+Version 1.2
 Design a gesture controlled bot that will help in supplying medications to the patients while both are safely socially distanced, which is user and skin friendly.
 
 ### 1.3 Identifying client's Constraints
@@ -47,8 +48,9 @@ Design a gesture controlled bot that will help in supplying medications to the p
 |5|Speed of the bot should be 2km/hr|
 |6|Maximum cost of the Bot should not exceed Rs.6000|
 
-### Problem definition 1.3
-**Design a gesture controlled bot whose range must cover 10 meters. The total weight of the bot must be 5-6 Kilograms while dimension of the bot being 30cm*30cm*30cm.The battery backup should approximately be of 2 hours and the speed of the bot must be 2Km/hour and the total cost of the bot should not exceed Rs.6000.
+### Problem definition 
+Version 1.3
+Design a gesture controlled bot whose range must cover 10 meters. The total weight of the bot must be 5-6 Kilograms while dimension of the bot being 30cm*30cm*30cm.The battery backup should approximately be of 2 hours and the speed of the bot must be 2Km/hour and the total cost of the bot should not exceed Rs.6000.
 
 ### 1.4 Identifying client's functions
 |SL.NO|Functions|
@@ -57,6 +59,7 @@ Design a gesture controlled bot that will help in supplying medications to the p
 |2|Bot works on wireless communication.|
 |3|Bot is controlled through hand gestures.|
 
-### Problem definition 1.4
+### Problem definition 
+Version 1.4
 Design a gesture controlled bot that will help in supplying medications or similar materials to patients while maintaining social distance, which is user and skin friendly. The bot should have a range of about 10 meters while weighing 5-6 Kilograms. The dimensions of bot should be approximately 30cmx30cmx30cm with a battery backup of 2 hours and the speed of the bot must be approximately 2Km/hour. The total cost of the bot should not exceed Rs.6000.The functions of the bot should include detection of any possible obstacle in the path. It works on wireless communications and controlled through hand gestures.
 
