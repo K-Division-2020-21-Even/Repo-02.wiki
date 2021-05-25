@@ -47,3 +47,11 @@ Design a gesture controlled bot that will help in supplying medications to the p
 |5|Speed of the bot should be 2km|
 |6|Maximum cost of the Bot should not exceed Rs.6000|
 
+### 1.4 Identifying client's functions
+|SL.NO|Functions|
+|-----|---------|
+|1|Detect any obstacles in the path is a feature expected.|
+|2|Bot works on wireless communication.|
+|3|Bot is controlled through hand gestures.|
+|4|The extra advantage of the bot is to monitor the patients in the wards.|
+
