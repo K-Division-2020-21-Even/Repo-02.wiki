@@ -25,3 +25,25 @@ Problem Definition-
 
 Version 1.1
 Design a wireless gesture controlled robot which can be controlled over hand gestures and deliver certain goods within the range of its communication.
+
+### 1.2 Identifying client's Objective:
+|SL.NO|Objective|
+|-----|---------|
+|1|For a healthcare worker the demand of the time is to maintain the social distancing owing to COVID situation and equally imp is treat the patients in this case we can use bot to supply medications and monitor patient.| 
+|2|The bot is built by acrylic sheets.|
+|3|Bot is user friendly.|
+|4|Bot is skin friendly.|
+
+### Problem definition 1.2
+Design a gesture controlled bot that will help in supplying medications to the patients while maintaining social distancing, which is user and skin friendly.
+
+### 1.3 Identifying client's Constraints
+|SL.NO|Constraints|
+|-----|-----------|
+|1|Range of the bot should be 10 meters|
+|2|Maximum weight of the bot should be 5-6kilograms|
+|3|Dimensions of the bot should be 30cmx30cmx30cm|
+|4|Battery backup should be 2 hours|
+|5|Speed of the bot should be 2km|
+|6|Maximum cost of the Bot should not exceed Rs.6000|
+
