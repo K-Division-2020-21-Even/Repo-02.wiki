@@ -47,6 +47,9 @@ Design a gesture controlled bot that will help in supplying medications to the p
 |5|Speed of the bot should be 2km|
 |6|Maximum cost of the Bot should not exceed Rs.6000|
 
+### Problem definition 1.3
+Design a gesture controlled bot whose range must cover 10 meters.The total wieght of the bot must be 5-6 Kilograms.The total size of the bot be underthe dimension of 30cm*30cm*30cm.The battery backupshould be of 2 hours.The speed of the bot must be such that ,it reach the destion at 2Km/hour.The total cost of the bot should not exceed Rs.6000.
+
 ### 1.4 Identifying client's functions
 |SL.NO|Functions|
 |-----|---------|
