@@ -20,6 +20,7 @@ We need a gesture controlled robot to deliver small packages which may include f
 |12|How does the bot work?|Wireless communication|Functions|
 |13|How is the bot controlled?|Through hand gestures|Functions|
 |14|Extra advantages of the bot?|Used to monitor the patients in the wards|Functions|
+|15|Audio instructions from speaker|Function|
 
 Problem Definition-
 
@@ -58,8 +59,9 @@ Design a gesture controlled bot whose range must cover 10 meters. The total weig
 |1|Detect any possible obstacles in the path is a feature expected.|
 |2|Bot works on wireless communication.|
 |3|Bot is controlled through hand gestures.|
+|4|Audio instructions from speaker.|
 
 ### Problem definition 
 Version 1.4
-Design a gesture controlled bot that will help in supplying medications or similar materials to patients while maintaining social distance, which is user and skin friendly. The bot should have a range of about 10 meters while weighing 5-6 Kilograms. The dimensions of bot should be approximately 30cmx30cmx30cm with a battery backup of 2 hours and the speed of the bot must be approximately 2Km/hour. The total cost of the bot should not exceed Rs.6000.The functions of the bot should include detection of any possible obstacle in the path. It works on wireless communications and controlled through hand gestures.
+Design a gesture controlled bot that will help in supplying medications or similar materials to patients while maintaining social distance, which is user and skin friendly. The bot should have a range of about 10 meters while weighing 5-6 Kilograms. The dimensions of bot should be approximately 30cmx30cmx30cm with a battery backup of 2 hours and the speed of the bot must be approximately 2Km/hour. The total cost of the bot should not exceed Rs.6000.The functions of the bot should include detection of any possible obstacle in the path. It works on wireless communications and controlled through hand gestures also produces instructions through speakers.
 
